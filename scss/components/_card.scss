@@ -1,0 +1,238 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.card {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    background: $color-bg;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+    border: 1px solid $color-line;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 58px;
+
+    &__image {
+        width: 100%;
+        height: 428px;
+        object-fit: cover;
+    }
+
+    &__body {
+        padding: 0 20px 45px;
+        display: flex;
+        flex-direction: column;
+        gap: 47px;
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    &__name {
+        color: $color-text;
+        font-size: 36px;
+        @include title-font;
+        line-height: 45px;
+    }
+
+    &__meta {
+        color: $color-muted;
+        font-size: 18px;
+        line-height: 28.8px;
+    }
+
+    &__sep {
+        color: $color-text;
+    }
+
+    &__price {
+        color: $color-text;
+        font-size: 24px;
+        @include title-font;
+        line-height: 31.2px;
+    }
+
+    &__value {
+        font-size: 36px;
+        line-height: 45px;
+    }
+
+    @include tablet {
+        width: 100%;
+    }
+
+    @include phone {
+        .expeditions & {
+            flex-direction: row;
+            align-items: stretch;
+            gap: 0;
+        }
+
+        .expeditions &__image {
+            width: 132px;
+            height: auto;
+            min-height: 132px;
+            flex-shrink: 0;
+        }
+
+        .expeditions &__body {
+            padding: 14px 16px;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .expeditions &__text {
+            gap: 6px;
+        }
+
+        .expeditions &__name {
+            font-size: 22px;
+            line-height: 1.2;
+        }
+
+        .expeditions &__meta {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .expeditions &__price {
+            color: $color-green;
+            font-size: 16px;
+            line-height: 1.2;
+        }
+
+        .expeditions &__value {
+            font-size: 22px;
+            line-height: 1.2;
+        }
+    }
+
+    &--link {
+        color: inherit;
+        text-decoration: none;
+        transition: transform 0.2s;
+
+        &:hover {
+            transform: translateY(-4px);
+        }
+    }
+
+    &__media {
+        position: relative;
+    }
+
+    &--wide {
+        width: 100%;
+        gap: 0;
+        background: $color-white;
+        border: 0;
+        border-radius: 16px;
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+
+        .card__image {
+            height: 280px;
+
+            @include phone {
+                height: 220px;
+            }
+        }
+
+        .card__body {
+            gap: 28px;
+            padding: 22px 22px 26px;
+
+            @include phone {
+                position: absolute;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                flex-direction: row;
+                align-items: flex-end;
+                justify-content: space-between;
+                gap: 12px;
+                padding: 28px 16px 14px;
+                background: linear-gradient(transparent, rgba(0, 0, 0, 0.78));
+            }
+        }
+
+        .card__text {
+            gap: 8px;
+        }
+
+        .card__name {
+            font-size: 32px;
+            line-height: 40px;
+
+            @include phone {
+                font-size: 22px;
+                line-height: 1.2;
+                color: #ffffff;
+            }
+        }
+
+        .card__meta {
+            font-size: 16px;
+
+            @include phone {
+                color: #ffffff;
+            }
+        }
+
+        .card__price {
+            @include phone {
+                color: #ffffff;
+                font-size: 16px;
+                line-height: 1.2;
+                margin-left: auto;
+                text-align: right;
+                white-space: nowrap;
+            }
+        }
+
+        .card__value {
+            @include phone {
+                font-size: 20px;
+                line-height: 1.2;
+            }
+        }
+    }
+
+    &__badge {
+        position: absolute;
+        left: 16px;
+        bottom: 16px;
+
+        @include phone {
+            top: 12px;
+            right: 12px;
+            bottom: auto;
+            left: auto;
+            z-index: 2;
+        }
+        padding: 5px 12px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 18px;
+
+        &--easy {
+            background: #e5f6ea;
+            color: #3c9a5c;
+        }
+
+        &--mid {
+            background: #fdf1e4;
+            color: #d4893a;
+        }
+
+        &--hard {
+            background: #fdecee;
+            color: #d45d72;
+        }
+    }
+}

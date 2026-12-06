@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Маршруты — Alpine Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header header--bar header--light">
+        <div class="container header__bar">
+            <button class="header__burger" type="button" aria-expanded="false" aria-label="Меню">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+            <a class="logo logo--dark" href="index.html">
+                <img class="logo__img" src="images/logo_36x36_icon.png" alt="">
+                <span class="logo__text">Alpine<br>Club</span>
+            </a>
+            <nav class="nav">
+                <a class="nav__link" href="index.html">Главная</a>
+                <a class="nav__link nav__link--active" href="routes.html">Маршруты</a>
+                <a class="nav__link" href="about.html">О клубе</a>
+                <a class="nav__link" href="#footer">Контакты</a>
+            </nav>
+            <a class="header__phone" href="tel:+375112223344">+375 11 222 33 44</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog">
+            <div class="container">
+                <h1 class="catalog__title">Наши маршруты</h1>
+                <div class="filters" data-filters>
+                    <button class="filters__item" type="button" data-filter="all">все</button>
+                    <button class="filters__item" type="button" data-filter="easy">Легкие</button>
+                    <button class="filters__item" type="button" data-filter="mid">Средние</button>
+                    <button class="filters__item" type="button" data-filter="hard">Сложные</button>
+                </div>
+                <div class="catalog__list">
+                    <a class="card card--link card--wide" href="route.html" data-level="easy">
+                        <div class="card__media">
+                            <img class="card__image" src="images/meadow-mountains.png" alt="Архыз">
+                            <span class="card__badge card__badge--easy">легкий</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__text">
+                                <h2 class="card__name">Архыз</h2>
+                                <p class="card__meta">2650 м <span class="card__sep">-</span> 4 дней</p>
+                            </div>
+                            <p class="card__price">от <span class="card__value">$3 800</span></p>
+                        </div>
+                    </a>
+
+                    <a class="card card--link card--wide" href="route.html" data-level="mid">
+                        <div class="card__media">
+                            <img class="card__image" src="images/snow-peak.png" alt="Монблан">
+                            <span class="card__badge card__badge--mid">средний</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__text">
+                                <h2 class="card__name">Монблан</h2>
+                                <p class="card__meta">4810 м <span class="card__sep">-</span> 6 дней</p>
+                            </div>
+                            <p class="card__price">от <span class="card__value">$5 700</span></p>
+                        </div>
+                    </a>
+
+                    <a class="card card--link card--wide" href="route.html" data-level="mid">
+                        <div class="card__media">
+                            <img class="card__image" src="images/valley-river.png" alt="Катунь">
+                            <span class="card__badge card__badge--mid">средний</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__text">
+                                <h2 class="card__name">Катунь</h2>
+                                <p class="card__meta">3200 м <span class="card__sep">-</span> 6 дней</p>
+                            </div>
+                            <p class="card__price">от <span class="card__value">$5 200</span></p>
+                        </div>
+                    </a>
+
+                    <a class="card card--link card--wide" href="route.html" data-level="hard">
+                        <div class="card__media">
+                            <img class="card__image" src="images/glacier.png" alt="Авача">
+                            <span class="card__badge card__badge--hard">сложный</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__text">
+                                <h2 class="card__name">Авача</h2>
+                                <p class="card__meta">2741 м <span class="card__sep">-</span> 8 дней</p>
+                            </div>
+                            <p class="card__price">от <span class="card__value">$8 100</span></p>
+                        </div>
+                    </a>
+
+                    <a class="card card--link card--wide" href="route.html" data-level="hard">
+                        <div class="card__media">
+                            <img class="card__image" src="images/volcano-snow.png" alt="Эльбрус">
+                            <span class="card__badge card__badge--hard">сложный</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__text">
+                                <h2 class="card__name">Эльбрус</h2>
+                                <p class="card__meta">5642 м <span class="card__sep">-</span> 7 дней</p>
+                            </div>
+                            <p class="card__price">от <span class="card__value">$10 000</span></p>
+                        </div>
+                    </a>
+
+                    <a class="card card--link card--wide" href="route.html" data-level="hard">
+                        <div class="card__media">
+                            <img class="card__image" src="images/mountain-fog.png" alt="Белуха">
+                            <span class="card__badge card__badge--hard">сложный</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__text">
+                                <h2 class="card__name">Белуха</h2>
+                                <p class="card__meta">4065 м <span class="card__sep">-</span> 11 дней</p>
+                            </div>
+                            <p class="card__price">от <span class="card__value">$12 500</span></p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer__main">
+                <div class="footer__col footer__col--about">
+                    <a class="logo" href="index.html">
+                        <img class="logo__img" src="images/logo_36x36_icon.png" alt="">
+                        <span class="logo__text">Alpine<br>Club</span>
+                    </a>
+                    <p class="footer__about">Ваш проводник в мир первых горных вершин</p>
+                </div>
+
+                <div class="footer__col footer__col--contacts">
+                    <h2 class="footer__title">Контакты</h2>
+                    <div class="footer__contacts">
+                        <a class="footer__contact" href="tel:+375333527642">+375 33 352 76 42</a>
+                        <a class="footer__contact" href="mailto:mir.dashkevich@gmail.com">mir.dashkevich@gmail.com</a>
+                        <a class="footer__contact" href="https://www.google.com/maps/search/?api=1&amp;query=Минск+проспект+Победителей+12" target="_blank" rel="noopener noreferrer">г.Минск пр-т Победителей 12</a>
+                    </div>
+                </div>
+
+                <div class="footer__col footer__col--social">
+                    <h2 class="footer__title">Следите за нами</h2>
+                    <div class="footer__socials">
+                        <a class="footer__icon" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></a>
+                        <a class="footer__icon" href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.2 11.4 20.8 4.2 14 20.2l-2.4-6.4L3.2 11.4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M11.6 13.8 20.8 4.2" stroke="currentColor" stroke-width="1.6"/></svg></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer__bottom">
+            <div class="container footer__bottom-inner">
+                <p class="footer__copy">© 2026 Alpine Club. Все права отсутствуют</p>
+                <div class="footer__links">
+                    <a class="footer__link" href="404.html">Политика конфиденциальности</a>
+                    <a class="footer__link" href="404.html">Договор оферты</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/menu.js"></script>
+    <script src="js/filters.js"></script>
+</body>
+</html>

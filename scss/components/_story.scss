@@ -1,0 +1,51 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.story {
+    padding-top: 72px;
+    padding-bottom: 28px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr 1.05fr;
+        gap: 48px;
+        align-items: center;
+
+        @include phone {
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+    }
+
+    &__label {
+        color: $color-green;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    &__title {
+        margin-top: 14px;
+        color: $color-text;
+        font-size: 40px;
+        line-height: 1.15;
+        @include title-font;
+
+        @include tablet {
+            font-size: 30px;
+        }
+    }
+
+    &__text {
+        margin-top: 18px;
+        color: #5f5f5f;
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    &__image {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        border-radius: 16px;
+    }
+}

@@ -1,0 +1,8 @@
+@use '../abstracts/variables' as *;
+
+body {
+    font-family: $font-text;
+    background: $color-bg;
+    color: $color-text;
+    overflow-x: hidden;
+}

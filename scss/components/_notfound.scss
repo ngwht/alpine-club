@@ -1,0 +1,49 @@
+@use '../abstracts/variables' as *;
+
+.notfound {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: $color-white;
+    text-align: center;
+
+    &__code {
+        color: $color-green;
+        font-family: $font-title;
+        font-weight: 800;
+        font-size: 168px;
+        line-height: 0.85;
+        letter-spacing: -4px;
+    }
+
+    &__title {
+        margin-top: 8px;
+        color: #4a4a4a;
+        font-family: $font-title;
+        font-size: 42px;
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    &__text {
+        margin-top: 12px;
+        color: #8a8a8a;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    &__link {
+        margin-top: 28px;
+        color: $color-green;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}

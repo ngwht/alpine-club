@@ -1,0 +1,68 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.hero {
+    background: url("images/mountain-lake.png") no-repeat center center / cover;
+    min-height: 900px;
+    display: flex;
+    flex-direction: column;
+
+    @include tablet {
+        min-height: 640px;
+    }
+
+    @include phone {
+        min-height: 520px;
+    }
+
+    &__inner {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__content {
+        margin-top: auto;
+        margin-bottom: auto;
+        max-width: 542px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 34px;
+
+        @include phone {
+            gap: 18px;
+        }
+    }
+
+    &__title {
+        color: $color-white;
+        font-size: 64px;
+        font-family: $font-title;
+        font-weight: 800;
+        line-height: 70.4px;
+
+        @include tablet {
+            font-size: 44px;
+            line-height: 52px;
+        }
+
+        @include phone {
+            font-size: 32px;
+            line-height: 1.15;
+        }
+    }
+
+    &__text {
+        color: $color-white;
+        font-size: 24px;
+        font-family: $font-title;
+        font-weight: 700;
+        line-height: 31.2px;
+
+        @include phone {
+            font-size: 16px;
+            line-height: 1.4;
+        }
+    }
+}

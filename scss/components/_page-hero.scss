@@ -1,0 +1,50 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.page-hero {
+    position: relative;
+    min-height: 560px;
+
+    @include phone {
+        min-height: 360px;
+    }
+    display: flex;
+    align-items: center;
+    background: url("images/ridge-group.png") center 42% / cover no-repeat;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg, rgba(12, 22, 32, 0.55), rgba(12, 22, 32, 0.12) 70%);
+    }
+
+    &__inner {
+        position: relative;
+        z-index: 1;
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    &__title {
+        color: $color-white;
+        font-size: 64px;
+        line-height: 1.05;
+        @include title-font;
+
+        @include tablet {
+            font-size: 40px;
+        }
+
+        @include phone {
+            font-size: 32px;
+        }
+    }
+
+    &__text {
+        margin-top: 14px;
+        color: $color-white;
+        font-size: 20px;
+        line-height: 1.4;
+    }
+}

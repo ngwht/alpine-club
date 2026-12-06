@@ -1,0 +1,28 @@
+$font-text: 'Inter', sans-serif;
+$font-title: 'Manrope', sans-serif;
+
+$color-text: #1a1a1a;
+$color-muted: #6b6b6b;
+$color-bg: #fffdfd;
+$color-white: #ffffff;
+$color-green: #2d5a3d;
+$color-green-hover: #21432d;
+$color-footer: #141414;
+$color-features: #f5f5f3;
+$color-line: #e5e5e5;
+
+$container-width: 1440px;
+$container-padding-mobile: 20px;
+
+$grid-columns: 12;
+$grid-column: 78px;
+$grid-gutter: 24px;
+$grid-margin: 120px;
+$container-padding: $grid-margin;
+
+@function grid-span($columns) {
+    @return $columns * $grid-column + ($columns - 1) * $grid-gutter;
+}
+
+$bp-tablet: 1024px;
+$bp-phone: 767px;

@@ -1,0 +1,18 @@
+@use 'variables' as *;
+
+@mixin tablet {
+    @media (max-width: $bp-tablet) {
+        @content;
+    }
+}
+
+@mixin phone {
+    @media (max-width: $bp-phone) {
+        @content;
+    }
+}
+
+@mixin title-font {
+    font-family: $font-title;
+    font-weight: 700;
+}

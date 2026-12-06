@@ -1,0 +1,46 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.stats {
+    padding-top: 36px;
+    padding-bottom: 20px;
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        border: 1px solid #ececec;
+        border-radius: 10px;
+        overflow: hidden;
+
+        @include tablet {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+
+    &__item {
+        text-align: center;
+        padding: 28px 12px;
+
+        & + & {
+            border-left: 1px solid #ececec;
+
+            @include tablet {
+                border-left: 0;
+            }
+        }
+    }
+
+    &__value {
+        color: $color-green;
+        font-size: 40px;
+        line-height: 1.1;
+        @include title-font;
+    }
+
+    &__label {
+        margin-top: 6px;
+        color: #8a8a8a;
+        font-size: 14px;
+        line-height: 1.4;
+    }
+}

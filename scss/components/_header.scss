@@ -1,0 +1,130 @@
+@use '../abstracts/mixins' as *;
+
+.header {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+
+    @include tablet {
+        height: auto;
+    }
+
+    &--bar {
+        display: block;
+        background: #ffffff;
+        border-bottom: 1px solid #ececec;
+    }
+
+    &__bar {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        height: 80px;
+
+        .nav {
+            justify-self: center;
+
+            @include tablet {
+                justify-self: start;
+                width: 100%;
+                left: 0;
+                right: auto;
+                margin-left: 0;
+            }
+        }
+
+        .header__phone {
+            justify-self: end;
+        }
+
+        @include tablet {
+            grid-template-columns: 40px 1fr 40px;
+            height: 64px;
+
+            .logo {
+                justify-self: center;
+            }
+        }
+    }
+
+    &__burger {
+        display: none;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        cursor: pointer;
+        justify-self: start;
+
+        @include tablet {
+            display: flex;
+        }
+    }
+
+    &__burger-line {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: #ffffff;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    &__burger--open &__burger-line:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    &__burger--open &__burger-line:nth-child(2) {
+        opacity: 0;
+    }
+
+    &__burger--open &__burger-line:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    &--light {
+        .nav__link {
+            color: #6b6b6b;
+        }
+
+        .nav__link--active {
+            color: #2d5a3d;
+        }
+
+        .header__phone {
+            color: #1a1a1a;
+        }
+
+        .header__burger-line {
+            background: #1a1a1a;
+        }
+    }
+
+    &--overlay {
+        display: block;
+        width: 100%;
+        height: auto;
+        background: rgba(16, 42, 68, 0.5);
+    }
+
+    &__phone {
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.7px;
+        text-decoration: none;
+
+        @include tablet {
+            display: none;
+        }
+    }
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись на восхождение — Alpine Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="booking-page">
+
+    <main class="booking">
+        <div class="container">
+            <a class="booking__back" href="routes.html">‹ Вернуться назад</a>
+            <div class="booking__logo">
+                <a class="logo logo--green" href="index.html">
+                    <img class="logo__img" src="images/logo_36x36_icon.png" alt="">
+                    <span class="logo__text">Alpine<br>Club</span>
+                </a>
+            </div>
+
+            <section class="booking__card">
+                <h1 class="booking__title">Запись на восхождение</h1>
+                <p class="booking__text">Заполните форму — мы свяжемся с вами в течение 24 часов</p>
+                <form class="booking__form" id="booking-form">
+                    <div class="field">
+                        <span class="field__label">Маршрут</span>
+                        <select class="field__control" name="route">
+                            <option selected>Катунь — горная долина</option>
+                            <option>Архыз</option>
+                            <option>Монблан</option>
+                            <option>Авача</option>
+                            <option>Эльбрус</option>
+                            <option>Белуха</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <span class="field__label">Имя</span>
+                        <input class="field__control" type="text" name="name" placeholder="Введите ваше имя" required>
+                    </div>
+                    <div class="field">
+                        <span class="field__label">Телефон</span>
+                        <input class="field__control" type="tel" name="phone" placeholder="+375 (__) ___-__-__" required>
+                    </div>
+                    <div class="field">
+                        <span class="field__label">Email</span>
+                        <input class="field__control" type="email" name="email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="field">
+                        <span class="field__label">Дата выезда</span>
+                        <select class="field__control" name="month" required>
+                            <option value="" selected disabled>Выберите месяц</option>
+                            <option>Январь</option>
+                            <option>Февраль</option>
+                            <option>Март</option>
+                            <option>Апрель</option>
+                            <option>Май</option>
+                            <option>Июнь</option>
+                            <option>Июль</option>
+                            <option>Август</option>
+                            <option>Сентябрь</option>
+                            <option>Октябрь</option>
+                            <option>Ноябрь</option>
+                            <option>Декабрь</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <span class="field__label">Количество человек</span>
+                        <select class="field__control" name="people">
+                            <option selected>1 человек</option>
+                            <option>2 человека</option>
+                            <option>3 человека</option>
+                            <option>4 человека</option>
+                            <option>5 человек</option>
+                            <option>6 человек</option>
+                            <option>7 человек</option>
+                            <option>8 человек</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <span class="field__label">Комментарий</span>
+                        <textarea class="field__control field__control--area" name="comment" placeholder="Пожелания, опыт, вопросы"></textarea>
+                    </div>
+                    <button class="button button--block" type="button">Забронировать место</button>
+                    <p class="booking__note">Нажимая кнопку, вы соглашаетесь с <a href="404.html">политикой конфиденциальности</a></p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>

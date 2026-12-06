@@ -1,0 +1,181 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.footer {
+    background: $color-footer;
+    padding-top: 60px;
+    padding-bottom: 20px;
+
+    &__main {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        column-gap: $grid-gutter;
+        align-items: start;
+        padding-bottom: 40px;
+
+        @include tablet {
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 24px;
+        }
+
+        @include phone {
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            justify-items: start;
+            text-align: left;
+        }
+    }
+
+    &__col {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        min-width: 0;
+        text-align: center;
+
+        &--about {
+            grid-column: 1 / span 3;
+        }
+
+        &--contacts {
+            grid-column: 5 / span 4;
+        }
+
+        &--social {
+            grid-column: 10 / span 3;
+        }
+
+        @include tablet {
+            &--about,
+            &--contacts,
+            &--social {
+                grid-column: auto;
+                width: 100%;
+            }
+        }
+
+        @include phone {
+            align-items: flex-start;
+            text-align: left;
+
+            &--about {
+                display: none;
+            }
+        }
+    }
+
+    &__about {
+        color: $color-white;
+        font-size: 18px;
+        line-height: 28.8px;
+        max-width: 242px;
+    }
+
+    &__title {
+        color: $color-white;
+        font-size: 24px;
+        @include title-font;
+        line-height: 31.2px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+
+        @include phone {
+            height: auto;
+            font-size: 13px;
+            line-height: 1.3;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+    }
+
+    &__contacts {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        color: $color-white;
+        font-size: 16px;
+        line-height: 25.6px;
+
+        @include phone {
+            font-size: 13px;
+            line-height: 1.45;
+            overflow-wrap: anywhere;
+        }
+    }
+
+    &__contact {
+        color: inherit;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    &__socials {
+        display: flex;
+        gap: 22px;
+    }
+
+    &__icon {
+        width: 32px;
+        height: 32px;
+        color: $color-white;
+        display: block;
+
+        svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+    }
+
+    &__bottom {
+        border-top: 1px solid $color-white;
+        width: 100%;
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        color: $color-white;
+        font-size: 14px;
+        line-height: 21px;
+    }
+
+    &__bottom-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        width: 100%;
+
+        @include tablet {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    &__link {
+        color: inherit;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    &__links {
+        display: flex;
+        gap: 40px;
+
+        @include tablet {
+            flex-direction: column;
+            gap: 10px;
+        }
+    }
+}

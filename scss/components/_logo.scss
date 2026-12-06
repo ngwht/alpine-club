@@ -1,0 +1,35 @@
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    line-height: 1.15;
+    text-decoration: none;
+
+    &__img {
+        width: 36px;
+        height: 33px;
+        display: block;
+        filter: brightness(0) invert(1);
+    }
+
+    &--dark {
+        color: #1a1a1a;
+
+        .logo__img {
+            filter: brightness(0);
+        }
+    }
+
+    &--green {
+        color: #2d5a3d;
+
+        .logo__img {
+            filter: brightness(0) saturate(100%) invert(24%) sepia(22%) saturate(900%) hue-rotate(85deg);
+        }
+    }
+}
