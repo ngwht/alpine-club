@@ -2,13 +2,13 @@
 @use '../abstracts/mixins' as *;
 
 .values {
-    padding-top: 48px;
-    padding-bottom: 90px;
+    padding-top: 16px;
+    padding-bottom: 76px;
 
     &__list {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        gap: 28px;
+        gap: 24px;
 
         @include tablet {
             grid-template-columns: 1fr 1fr;
@@ -20,23 +20,27 @@
     text-align: center;
 
     &__icon {
-        width: 64px;
-        height: 64px;
+        width: 89px;
+        height: 89px;
         object-fit: contain;
         margin: 0 auto;
     }
 
     &__name {
-        margin-top: 16px;
+        margin-top: 21px;
         color: $color-text;
-        font-size: 18px;
+        font-size: 24px;
+        line-height: 31.2px;
         @include title-font;
     }
 
     &__text {
-        margin-top: 10px;
+        margin-top: 20px;
+        max-width: 282px;
+        margin-left: auto;
+        margin-right: auto;
         color: #7a7a7a;
-        font-size: 14px;
-        line-height: 1.55;
+        font-size: 16px;
+        line-height: 25.6px;
     }
 }

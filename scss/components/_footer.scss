@@ -3,15 +3,20 @@
 
 .footer {
     background: $color-footer;
-    padding-top: 60px;
-    padding-bottom: 20px;
+    padding-top: 62px;
+    padding-bottom: 46px;
+
+    @include phone {
+        padding-top: 32px;
+        padding-bottom: 20px;
+    }
 
     &__main {
         display: grid;
         grid-template-columns: repeat(12, minmax(0, 1fr));
         column-gap: $grid-gutter;
         align-items: start;
-        padding-bottom: 40px;
+        padding-bottom: 115px;
 
         @include tablet {
             grid-template-columns: 1fr 1fr 1fr;
@@ -22,6 +27,7 @@
             grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
             justify-items: start;
             text-align: left;
+            padding-bottom: 28px;
         }
     }
 
@@ -68,7 +74,12 @@
         color: $color-white;
         font-size: 18px;
         line-height: 28.8px;
-        max-width: 242px;
+        max-width: 282px;
+        margin-top: 15px;
+
+        @include phone {
+            margin-top: 0;
+        }
     }
 
     &__title {
@@ -76,12 +87,13 @@
         font-size: 24px;
         @include title-font;
         line-height: 31.2px;
-        height: 60px;
-        display: flex;
-        align-items: center;
+        margin-top: -16px;
+        margin-bottom: 16px;
 
         @include phone {
             height: auto;
+            margin-top: 0;
+            margin-bottom: 0;
             font-size: 13px;
             line-height: 1.3;
             letter-spacing: 0.04em;
@@ -96,11 +108,13 @@
         color: $color-white;
         font-size: 16px;
         line-height: 25.6px;
+        margin-top: 13px;
 
         @include phone {
             font-size: 13px;
             line-height: 1.45;
             overflow-wrap: anywhere;
+            margin-top: 0;
         }
     }
 
@@ -115,13 +129,24 @@
 
     &__socials {
         display: flex;
-        gap: 22px;
+        gap: 55px;
+        margin-top: 30px;
+
+        @include phone {
+            margin-top: 0;
+            gap: 22px;
+        }
     }
 
     &__icon {
-        width: 32px;
-        height: 32px;
+        width: 48px;
+        height: 48px;
         color: $color-white;
+
+        @include phone {
+            width: 32px;
+            height: 32px;
+        }
         display: block;
 
         svg {
@@ -134,7 +159,11 @@
     &__bottom {
         border-top: 1px solid $color-white;
         width: 100%;
-        padding-top: 20px;
+        padding-top: 39px;
+
+        @include phone {
+            padding-top: 16px;
+        }
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -152,6 +181,14 @@
         flex-wrap: wrap;
         gap: 20px;
         width: 100%;
+        max-width: none;
+        padding-left: 41px;
+        padding-right: 41px;
+
+        @include tablet {
+            padding-left: 20px;
+            padding-right: 20px;
+        }
 
         @include tablet {
             flex-direction: column;

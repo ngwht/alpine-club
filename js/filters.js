@@ -7,7 +7,6 @@
     var green = "#2d5a3d";
 
     function paint(button, active) {
-        button.style.transform = active ? "scale(0.82)" : "";
         button.style.borderColor = active ? green : "";
         button.style.color = active ? green : "";
         button.style.zIndex = active ? "1" : "";

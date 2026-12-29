@@ -9,7 +9,6 @@
         function setOpen(open) {
             nav.classList.toggle("nav--open", open);
             burger.classList.toggle("header__burger--open", open);
-            burger.setAttribute("aria-expanded", open ? "true" : "false");
         }
 
         burger.addEventListener("click", function (event) {
@@ -39,7 +38,6 @@
             });
             document.querySelectorAll(".header__burger--open").forEach(function (burger) {
                 burger.classList.remove("header__burger--open");
-                burger.setAttribute("aria-expanded", "false");
             });
         }
     });

@@ -5,7 +5,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 16px 42px;
+    padding: 14px 46px;
     background: $color-green;
     color: $color-white;
     font-size: 18px;
@@ -44,7 +44,8 @@
         box-shadow: none;
         font-size: 16px;
         line-height: 20px;
-        min-height: 52px;
+        min-height: 53px;
         padding: 16px 20px;
+        border-radius: 8px;
     }
 }

@@ -3,8 +3,14 @@
 
 .features {
     background: $color-features;
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 69px;
+    padding-bottom: 69px;
+
+    @media (min-width: 1025px) {
+        .feature:nth-child(2) {
+            transform: translateX(24px);
+        }
+    }
 
     &__list {
         display: grid;
@@ -57,5 +63,6 @@
         color: $color-muted;
         font-size: 16px;
         line-height: 25.6px;
+        margin-top: 2px;
     }
 }

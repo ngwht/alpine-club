@@ -12,16 +12,16 @@
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    gap: 58px;
+    gap: 49px;
 
     &__image {
         width: 100%;
-        height: 428px;
+        height: 419px;
         object-fit: cover;
     }
 
     &__body {
-        padding: 0 20px 45px;
+        padding: 9px 20px 77px;
         display: flex;
         flex-direction: column;
         gap: 47px;
@@ -131,11 +131,11 @@
         gap: 0;
         background: $color-white;
         border: 0;
-        border-radius: 16px;
+        border-radius: 0;
         box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
 
         .card__image {
-            height: 280px;
+            height: 269px;
 
             @include phone {
                 height: 220px;
@@ -143,8 +143,8 @@
         }
 
         .card__body {
-            gap: 28px;
-            padding: 22px 22px 26px;
+            gap: 48px;
+            padding: 36px 24px 44px;
 
             @include phone {
                 position: absolute;
@@ -165,10 +165,15 @@
         }
 
         .card__name {
-            font-size: 32px;
-            line-height: 40px;
+            font-size: 36px;
+            line-height: 45px;
+            font-weight: 800;
+            margin-top: -22px;
+            margin-bottom: 14px;
 
             @include phone {
+                margin-top: 0;
+                margin-bottom: 0;
                 font-size: 22px;
                 line-height: 1.2;
                 color: #ffffff;
@@ -176,7 +181,8 @@
         }
 
         .card__meta {
-            font-size: 16px;
+            font-size: 18px;
+            line-height: 28.8px;
 
             @include phone {
                 color: #ffffff;
@@ -204,8 +210,8 @@
 
     &__badge {
         position: absolute;
-        left: 16px;
-        bottom: 16px;
+        left: 17px;
+        bottom: 15px;
 
         @include phone {
             top: 12px;
@@ -214,11 +220,13 @@
             left: auto;
             z-index: 2;
         }
-        padding: 5px 12px;
+        width: 80px;
+        padding: 8px 0;
         border-radius: 999px;
-        font-size: 13px;
+        font-size: 14px;
         font-weight: 600;
-        line-height: 18px;
+        line-height: 19px;
+        text-align: center;
 
         &--easy {
             background: #e5f6ea;

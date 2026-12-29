@@ -6,7 +6,9 @@
     <title>Alpine Club — Покоряй вершины</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@700;800&display=swap" as="style">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="preload" href="images/mountain-lake.png" as="image">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,7 +16,7 @@
     <section class="hero">
         <header class="header header--overlay" id="header">
             <div class="container header__bar">
-                <button class="header__burger" type="button" aria-expanded="false" aria-label="Меню">
+                <button class="header__burger" type="button">
                     <span class="header__burger-line"></span>
                     <span class="header__burger-line"></span>
                     <span class="header__burger-line"></span>
@@ -126,8 +128,8 @@
                 <div class="footer__col footer__col--social">
                     <h2 class="footer__title">Следите за нами</h2>
                     <div class="footer__socials">
-                        <a class="footer__icon" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></a>
-                        <a class="footer__icon" href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.2 11.4 20.8 4.2 14 20.2l-2.4-6.4L3.2 11.4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M11.6 13.8 20.8 4.2" stroke="currentColor" stroke-width="1.6"/></svg></a>
+                        <a class="footer__icon" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></a>
+                        <a class="footer__icon" href="https://t.me/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none"><path d="M3.2 11.4 20.8 4.2 14 20.2l-2.4-6.4L3.2 11.4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M11.6 13.8 20.8 4.2" stroke="currentColor" stroke-width="1.6"/></svg></a>
                     </div>
                 </div>
             </div>
@@ -143,6 +145,6 @@
         </div>
     </footer>
 
-    <script src="js/menu.js"></script>
+    <script src="js/menu.js" defer></script>
 </body>
 </html>

@@ -29,7 +29,7 @@
     &__title {
         color: $color-white;
         font-size: 64px;
-        line-height: 1.05;
+        line-height: 70.4px;
         @include title-font;
 
         @include tablet {
@@ -42,9 +42,10 @@
     }
 
     &__text {
-        margin-top: 14px;
+        margin-top: 13px;
         color: $color-white;
-        font-size: 20px;
-        line-height: 1.4;
+        font-size: 24px;
+        line-height: 31.2px;
+        @include title-font;
     }
 }

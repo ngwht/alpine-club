@@ -2,14 +2,18 @@
 @use '../abstracts/mixins' as *;
 
 .story {
-    padding-top: 72px;
+    padding-top: 40px;
     padding-bottom: 28px;
 
     &__grid {
         display: grid;
-        grid-template-columns: 1fr 1.05fr;
-        gap: 48px;
-        align-items: center;
+        grid-template-columns: 588px 588px;
+        gap: 24px;
+        align-items: start;
+
+        @include tablet {
+            grid-template-columns: 1fr;
+        }
 
         @include phone {
             grid-template-columns: 1fr;
@@ -19,15 +23,17 @@
 
     &__label {
         color: $color-green;
-        font-size: 14px;
-        font-weight: 600;
+        font-size: 16px;
+        line-height: 25.6px;
+        font-weight: 400;
     }
 
     &__title {
         margin-top: 14px;
+        max-width: 520px;
         color: $color-text;
-        font-size: 40px;
-        line-height: 1.15;
+        font-size: 36px;
+        line-height: 45px;
         @include title-font;
 
         @include tablet {
@@ -36,10 +42,11 @@
     }
 
     &__text {
-        margin-top: 18px;
+        margin-top: 14px;
+        max-width: 588px;
         color: #5f5f5f;
-        font-size: 16px;
-        line-height: 1.65;
+        font-size: 18px;
+        line-height: 28.8px;
     }
 
     &__image {
