@@ -2,7 +2,7 @@
 @use '../abstracts/mixins' as *;
 
 .hero {
-    background: url("images/mountain-lake.png") no-repeat center center / cover;
+    background: url("images/mountain-lake.jpg") no-repeat center center / cover;
     min-height: 900px;
     display: flex;
     flex-direction: column;
